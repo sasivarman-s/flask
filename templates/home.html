@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <h1>This is the home page...</h1>
+    <p>flask is python framework</p>
+    <h2>{{language}}</h2>
+    <h1>{{framework}}</h1>
+    <h1>{{numbers}}</h1>
+
+    {% include 'mnc.html' %}
+
+    {% if language=='python' %}
+
+        <p>the language is {{language}}</p>
+     
+    {% elif language=='javascript' %}
+
+        <p>the language is {{language}}</p> 
+
+    {% else  %} 
+    
+        <p>{{language}}</p>
+
+    {% endif %}
+
+
+    <ul>
+        {% for num in numbers %}
+        <li>this is the number: {{num}}</li>
+        {% endfor %}
+    </ul>
+{% endblock %}
