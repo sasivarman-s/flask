@@ -1,6 +1,10 @@
 {% extends 'base.html' %}
 
+{% import 'macros.html' as element %}
+
 {% block content %}
+
+    {{ element.title("home") }}
     <h1>This is the home page...</h1>
     <p>flask is python framework</p>
     <h2>{{language}}</h2>

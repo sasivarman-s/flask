@@ -3,5 +3,9 @@
 {% block content %}
 
     <h1>This is Contact page</h1>
-    
+    <h2>{{data | lower}}</h2>
+    <h2>{{data | upper}}</h2>
+    <h2>{{data | title}}</h2>
+
+    <h1>{{number | double}}</h1>
 {% endblock %}
