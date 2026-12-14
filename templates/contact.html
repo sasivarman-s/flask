@@ -1,11 +1,14 @@
+<script src="https://cdn.tailwindcss.com"></script>
+
 {% extends 'base.html' %}
 
 {% block content %}
 
-    <h1>This is Contact page</h1>
+    <h1 class="p-1 m-1 text-green-600 text-4xl">This is Contact page</h1>
     <h2>{{data | lower}}</h2>
     <h2>{{data | upper}}</h2>
     <h2>{{data | title}}</h2>
 
     <h1>{{number | double}}</h1>
+    <h1>{{number | sqrt}}</h1>
 {% endblock %}

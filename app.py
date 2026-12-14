@@ -25,6 +25,10 @@ def contact_page(age):
 def double_num(n):
     return n*2
 
+@app.template_filter('sqrt')
+def sqrtval(n):
+    return n*n
+
 if __name__ == '__main__':
 
     app.run(port=5001,debug=True)
